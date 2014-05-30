@@ -1,0 +1,1 @@
+For more information, visit [truecrypt.ch](http://truecrypt.ch).
