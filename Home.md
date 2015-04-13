@@ -1,1 +1,1 @@
-For more information, visit [truecrypt.ch](http://truecrypt.ch).
+Use the wiki at https://github.com/OP420/TrueCrypt/wiki
